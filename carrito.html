@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito</title>
+    <link rel="stylesheet" href="estilos.css">
+    <header>
+      <div class="menu-left">
+    <div class="dropdown">
+      <button>Menú</button>
+      <div class="dropdown-content">
+      <a href="productos.html">Productos</a>
+      <a href="contactenos.html">Contáctenos</a>
+      <a href="acerca-nosotros.html">Acerca de Nosotros</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="logo">Panadería Las Delicias</div>
+
+  <nav class="nav-right">
+    <ul>
+      <li><button id="btn-iniciar-sesion">Iniciar Sesión</button></li>
+      <li><button id="btn-registrarse">Registrarse</button></li>
+    </ul>
+  </nav>
+  </header>
+
+    <main class="main-content">
+    <img src="Imagenes/Logo.png" alt="Productos de panadería">
+    <div class="description">
+         <h1>Panaderia Las Delicias </h1> 
+    </div>
+</head>
+<body>
+  <section class="carrito">
+  <h2>Carrito de Compras</h2>
+  <div id="carrito-items"></div>
+  <p>Total: $<span id="carrito-total">0</span></p>
+  <button id="vaciar-carrito">Vaciar carrito</button>
+  <button id="btn-pagar" class="btn-pagar">Pagar</button>
+</section>
+<script src="main.js"></script> 
+</body>
+</html>

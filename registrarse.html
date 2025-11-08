@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de usuario</title>
+    <link rel="stylesheet" href="estilos.css">
+    <header>
+      <div class="menu-left">
+    <div class="dropdown">
+      <button>Menú</button>
+      <div class="dropdown-content">
+      <a href="productos.html">Productos</a>
+      <a href="contactenos.html">Contáctenos</a>
+      <a href="acerca-nosotros.html">Acerca de Nosotros</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="logo">Panadería Las Delicias</div>
+
+  <nav class="nav-right">
+    <ul>
+      <li><button id="btn-iniciar-sesion">Iniciar Sesión</button></li>
+      <li><button id="btn-carrito">Carrito</button></li>
+    </ul>
+  </nav>
+  </header>
+
+  <main class="main-content">
+    <img src="Imagenes/Logo.png" alt="Productos de panadería">
+    <div class="description">
+         <h1>Panaderia Las Delicias </h1> 
+    </div>
+</head>
+<body>
+<div class="Registro-container">
+    <h2>Crear cuenta</h2>
+    <form id="form-Registro">
+      <label for="usuario">Nombre de usuario</label>
+      <input type="text" id="usuario" name="usuario" required>
+
+      <label for="Apellido">Apellido de usuario</label>
+      <input type="text" id="Apellido" name="Apellido" required>
+
+      <label for="contraseña">Contraseña</label>
+      <input type="password" id="contraseña" name="contraseña" required>
+
+      <label for="confirmar">Confirmar contraseña</label>
+      <input type="password" id="confirmar" name="confirmar" required>
+
+      <button type="submit">Registrarse</button>
+    </form>
+    <div id="mensaje" class="mensaje"></div>
+  </div>
+  <script src="main.js"></script>
+
+</body>
+</html>

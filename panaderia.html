@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
+    <header>
+      <div class="menu-left">
+    <div class="dropdown">
+      <button>Menú</button>
+      <div class="dropdown-content">
+      <a href="contactenos.html">Contáctenos</a>
+      <a href="acerca-nosotros.html">Acerca de Nosotros</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="logo">Panadería Las Delicias</div>
+
+  <nav class="nav-right">
+    <ul>
+      <li><button id="btn-iniciar-sesion">Iniciar Sesión</button></li>
+      <li><button id="btn-registrarse">Registrarse</button></li>
+      <li><button id="btn-carrito">Carrito</button></li>
+    </ul>
+  </nav>
+  </header>
+</head>
+<body>
+<section class="productos">
+  <h1>Nuestros Productos</h1>
+  <div class= "botones-contenedor">
+  <a href="mas-vendidas.html" class="producto-boton">las mas vendidas</a>
+  <a href="tortas-fria.html" class="producto-boton">tortas frias</a>
+  <a href="tres-leches.html" class="producto-boton">tres leches</a>
+  <a href="caseras.html" class="producto-boton">caseras</a>
+  <a href="fantasticas.html" class="producto-boton">fantasticas</a>
+  </div>
+</section>
+
+<section class="panaderia">
+  <h1> Panadería</h1>
+  <div class="productos-grid">
+  
+  <div class="producto">
+  <img src="Imagenes/tostadas integrales.jpg" alt="tostadas integrales">
+  <h3>Tostadas integrales</h3>
+  <p>Tostadas crujientes elaboradas con harina integral 100% natural, ideales para acompañar desayunos o meriendas saludables.</p>
+  <span class="precio">$10.000</span> 
+  <button class="agregar-carrito" data-producto="tostadas integrales" data-precio="10.000" data-imagen="Imagenes/tostadas integrales.jpg">agregar al carrito </button>
+  </div>
+
+  <div class="producto">
+    <img src="Imagenes/rosca de arequipe.jpg" alt="rosca de arequipe">
+    <h3>Rosca de arequipe</h3>
+    <p>Rosca artesanal de masa suave y esponjosa, elaborada con harina de trigo, leche, huevos y mantequilla.</p>
+    <span class="precio">$8.000</span>
+    <button class="agregar-carrito" data-producto="rosca de arequipe" data-precio="8.000" data-imagen="Imagenes/rosca de arequipe.jpg">agregar al carrito</button>
+  </div>
+
+    <div class="producto">
+    <img src="Imagenes/brazo de reina.jpg" alt="brazo de reina">
+    <h3>Brazo de reina</h3>
+    <p>Delicioso bizcochuelo suave y esponjoso, relleno con cremoso arequipe y enrollado a la perfección. Ideal para compartir en cualquier ocasión.</p>
+    <span class="precio">$6.000</span>
+    <button class="agregar-carrito" data-producto="brazo de reina" data-precio="6.000" data-imagen="Imagenes/brazo de reina.jpg">agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+      <img src="Imagenes/buñuelos.jpg" alt="buñuelos">
+      <h3>Bueñuelos</h3>
+      <p>Bolitas doradas y crujientes por fuera, suaves y esponjosas por dentro, hechas con queso y masa tradicional.</p>
+      <span class="precio">$2.500</span>
+      <button class="agregar-carrito" data-producto="Bueñuelos" data-precio="2.500" data-imagen="Imagenes/buñuelos.jpg">agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+      <img src="Imagenes/chicharron.jpg" alt="chicharron">
+      <h3>chicharron</h3>
+      <p>Crujiente, dorado y horneado con amor. Perfecto para desayunos o meriendas.</p>
+      <span class="precio">$7.000</span>
+      <button class="agregar-carrito" data-producto="chicharron" data-precio="7.000" data-imagen="Imagenes/chicharron.jpg">agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+      <img src="Imagenes/croissant.jpg" alt="croissant">
+      <h3>croissant</h3>
+      <p>Hojaldrado, dorado y mantequilloso. Ideal para cualquier momento del día.</p>
+      <span class="precio">$6.000</span>
+      <button class="agregar-carrito" data-producto="croissant" data-precio="6.000" data-imagen="Imagenes/croissant.jpg">agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+      <img src="Imagenes/galletas biscuit.jpg" alt="galletas biscuit">
+      <h3>Galletas biscuit</h3>
+      <p>Galletas suaves, esponjosas y ligeramente crujientes por fuera</p>
+      <span class="precio">$3.000</span>
+      <button class="agregar-carrito" data-producto="galletas biscuit" data-precio="3.000" data-imagen="Imagenes/galletas biscuit.jpg">agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+      <img src="Imagenes/galletas de grajea.jpg" alt="galletas de grajea">
+      <h3>Galletas de grajea</h3>
+      <p>Galletas dulces, crujientes y decoradas con grageas de colores (bolitas de azúcar), ideales para niños y celebraciones.</p>
+      <span class="precio">$2.500</span>
+      <button class="agregar-carrito" data-producto="galletas de grajea" data-precio="2.500" data-imagen="Imagenes/galletas de grajea.jpg">agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+      <img src="Imagenes/milhojas.jpg" alt="milhojas">
+      <h3>Mil Hojas</h3>
+      <p>elicadas capas de hojaldre crujiente rellenas con una suave crema pastelera o arequipe.</p>
+      <span class="precio">$5.000</span>
+      <button class="agregar-carrito" data-producto="milhojas" data-precio="5.000" data-imagen="Imagenes/milhojas.jpg">agregar al carrito</button>
+    </div>
+    
+    <div class="producto">
+      <img src="Imagenes/mogolla.jpg" alt="mogolla">
+      <h3>Mogolla</h3>
+      <p>Panecillo tradicional de textura suave y ligeramente dulce, elaborado con harina de trigo o maíz. Perfecto para acompañar con café o como merienda casera.</p>
+      <span class="precio">$10.000</span>
+      <button class="agregar-carrito" data-producto="mogolla" data-precio="10.000" data-imagen="Imagenes/mogolla.jpg">agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+      <img src="Imagenes/pan coco.jpg" alt="pan coco">
+      <h3>Pan coco</h3>
+      <p>Suave y esponjoso pan dulce con un delicioso toque de coco rallado, perfecto para disfrutar en el desayuno o como merienda tropical.</p>
+      <span class="precio">$6.000</span>
+      <button class="agregar-carrito" data-producto="pan coco" data-precio="6.000" data-imagen="Imagenes/pan coco.jpg">agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+      <img src="Imagenes/pan de yuca.jpg" alt="pan de yuca">
+      <h3>Pan de yuc</h3>
+      <P>Pequeño pan horneado, crujiente por fuera y suave por dentro, elaborado con almidón de yuca y queso.</P>
+      <span class="precio">$8.000</span>
+      <button class="agregar-carrito" data-producto="pan de yuca" data-precio="8.000" data-imagen="Imagenes/pan de yuca.jpg">agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+      <img src="Imagenes/Pan quesillo.jpg" alt="pan quesillo">
+      <h3>Pan quesillo</h3>
+      <p>Pan suave y ligeramente salado, relleno con quesillo fresco que se derrite al hornearse. Perfecto para disfrutar caliente, con café o como snack tradicional.</p>
+      <span class="precio">$5.000</span>
+      <button class="agregar-carrito" data-producto="pan quesillo" data-precio="5.000" data-imagen="Imagenes/Pan quesillo.jpg">agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+      <img src="Imagenes/pan relleno con dulce de leche.png" alt="pan relleno con dulce de leche">
+      <h3>Pan relleno con dulce de leche</h3>
+      <p>Pan suave y esponjoso, ligeramente dulce, relleno generosamente con dulce de leche cremoso y tradicional.</p>
+      <span class="precio">$8.000</span>
+      <button class="agregar-carrito" data-producto="pan rellenocon dulce de leche" data-precio="8.000" data-imagen="Imagenes/pan relleno con dulce de leche.png">agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+      <img src="Imagenes/pandebono.jpg" alt="pandebono">
+      <h3>pandebono</h3>
+      <p>Panecillo redondo y suave, hecho con almidón de yuca, queso y un toque de dulzura. Tradicional de Colombia, ideal para disfrutar recién horneado con una bebida caliente.</p>
+      <span class="precio">$3.000</span>
+      <button class="agregar-carrito" data-producto="pandebono" data-precio="3.000" data-imagen="Imagenes/pandebono.jpg">agregar al carrito</button>
+    </div>
+  </div>
+</section>
+    <script src="main.js"></script>
+</body>
+</html>

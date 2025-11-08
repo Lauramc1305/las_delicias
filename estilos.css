@@ -340,6 +340,8 @@ nav button {
       margin: 4px;
       border-radius: 8px;
       font-size: 16px;
+      text-decoration: none;
+      display: inline-block;
       cursor: pointer;
       transition: background-color 0.3s;
       } 
@@ -362,11 +364,14 @@ nav button {
       margin: auto;
     }
 
-    .productos-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 20px;
-    }
+   .productos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding:  20px;
+}
 
     .producto {
       background-color: #fff;
@@ -424,6 +429,60 @@ nav button {
       background-color: #ade4fd;
     }
 
+    .carrito {
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #b8b6b6;
+    }
+
+    #carrito-items {
+      min-height: 10px;
+      margin-bottom: 10px;
+    }
+
+  .carrito-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+  }
+
+  #btn-pagar {
+  background-color: #e4a5f7;
+  color: white;
+  font-weight: bold;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  margin: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+  #btn-pagar:hover {
+  background-color: #ade4fd;
+  transform: scale(1.05);
+}
+
+  #vaciar-carrito {
+    background-color: #e4a5f7;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    display: block;
+    margin: 0 auto;
+  }
+
+  #vaciar-carrito:hover {
+    background-color: #ade4fd;
+  }
+
     /* Modulo inicio de sesion */
 
     .login-container {
@@ -433,7 +492,7 @@ nav button {
       box-shadow: 0 0 10px rgba(119, 51, 51, 0.1);
       width: 300px;
       position: absolute;
-      top: 55%;
+      top: 65%;
       left: 50%;
       transform: translate(-50%, -50%);
     }            
@@ -479,6 +538,55 @@ nav button {
     }
     .message {
       margin-top: 10px;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    /* Modulo registrarse*/
+
+    .Registro-container {
+    width: 300px;
+    margin: 50px auto;
+    padding: 25px;
+    background: rgb(226, 225, 225);
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+  }
+
+    .Registro-container h2 {
+      text-align: center;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+
+    input[type="text"],
+    input[type="password"] {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      box-sizing: border-box;
+    }
+
+    .Registro-container button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 15px;
+      background-color: #f864ae;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .Registro-container button:hover {
+      background-color: #ade4fd;
+    }
+
+    .mensaje {
+      margin-top: 15px;
       text-align: center;
       font-weight: bold;
     }

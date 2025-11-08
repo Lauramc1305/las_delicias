@@ -3,23 +3,44 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Productos</title>
+    <title>Document</title>
     <link rel="stylesheet" href="estilos.css">
+    <header>
+      <div class="menu-left">
+    <div class="dropdown">
+      <button>Menú</button>
+      <div class="dropdown-content">
+      <a href="contactenos.html">Contáctenos</a>
+      <a href="acerca-nosotros.html">Acerca de Nosotros</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="logo">Panadería Las Delicias</div>
+
+  <nav class="nav-right">
+    <ul>
+      <li><button id="btn-iniciar-sesion">Iniciar Sesión</button></li>
+      <li><button id="btn-registrarse">Registrarse</button></li>
+      <li><button id="btn-carrito">Carrito</button></li>
+    </ul>
+  </nav>
+  </header>
 </head>
-<section class="productos">
+<body>
+  <section class="productos">
   <h1>Nuestros Productos</h1>
 
   <div class= "botones-contenedor">
-  <button class="producto-boton">Panaderia</button>
-  <button class="producto-boton">las mas vendidas</button>
-  <button class="producto-boton">tortas frias</button>
-  <button class="producto-boton">tres leches</button>
-  <button class="producto-boton">caseras</button>
-  <button class="producto-boton">fantasticas</button>
+  <a href="panaderia.html" class="producto-boton">Panadería</a>
+  <a href="tortas-fria.html" class="producto-boton">tortas frias</a>
+  <a href="tres-leches.html" class="producto-boton">tres leches</a>
+  <a href="fantasticas.html"class="producto-boton">fantasticas</a>
+  <a href="caseras.html"class="producto-boton">caseras</a>
   </div>
 </section>
 
- <section class="mas-vendidos">
+<section class="mas-vendidos">
     <h2>Productos Más Vendidos</h2>
     <div class="productos-grid">
 
@@ -28,7 +49,7 @@
         <h3>Mil Hojas</h3>
         <p>elicadas capas de hojaldre crujiente rellenas con una suave crema pastelera o arequipe.</p>
         <span class="precio">$5.000</span>
-        <button class="agregar-carrito" data-producto="milhojas">agregar al carrito</button>
+        <button class="agregar-carrito" data-producto="milhojas" data-precio="5.000" data-imagen="Imagenes/milhojas.jpg">agregar al carrito</button>
       </div>
 
       <div class="producto">
@@ -36,15 +57,15 @@
         <h3>chicharron</h3>
         <p>Crujiente, dorado y horneado con amor. Perfecto para desayunos o meriendas.</p>
         <span class="precio">$7.000</span>
-        <button class="agregar-carrito" data-producto="chicharron">agregar al carrito</button></button>
+        <button class="agregar-carrito" data-producto="chicharron" data-precio="7.000" data-imagen="Imagenes/chicharron.jpg">agregar al carrito</button>
       </div>
 
       <div class="producto">
         <img src="Imagenes/torta de tres leches.jpg">
         <h3>Torta de tres leches</h3>
         <p>Bizcocho suave y esponjoso bañado en una mezcla de tres tipos de leche, cubierto con chantilly.</p>
-        <span class="precio">$40.000 - 100.000 </span>
-        <button class="agregar-carrito" data-producto="torta de tres leches" >agregar al carrito</button>
+        <span class="precio">$100.000 </span>
+        <button class="agregar-carrito" data-producto="torta de tres leches" data-precio="100.000" data-imagen="Imagenes/torta de tres leches.jpg">agregar al carrito</button>
 
       </div>
 
@@ -53,15 +74,15 @@
         <h3>croissant</h3>
         <p>Hojaldrado, dorado y mantequilloso. Ideal para cualquier momento del día.</p>
         <span class="precio">$6.000</span>
-        <button class="agregar-carrito" data-producto="croissant">agregar al carrito</button>
+        <button class="agregar-carrito" data-producto="croissant" data-precio="6.000" data-imagen="Imagenes/croissant.jpg">agregar al carrito</button>
       </div>
 
       <div class="producto">
         <img src="Imagenes/torta de chocolate.jpg" alt="Torta de Chocolate">
         <h3>Torta de Chocolate</h3>
         <p>Torta húmeda de chocolate con cobertura cremosa.</p>
-        <span class="precio">$20.000 - 70.000</span>
-        <button class="agregar-carrito" data-producto="torta de chocolate">agregar al carrito</button>
+        <span class="precio">$70.000</span>
+        <button class="agregar-carrito" data-producto="torta de chocolate" data-precio="70.000" data-imagen="Imagenes/torta de chocolate.jpg">agregar al carrito</button>
       </div>
 
       <div class="producto">
@@ -69,7 +90,7 @@
         <h3>Galletas biscuit</h3>
         <p>Galletas suaves, esponjosas y ligeramente crujientes por fuera</p>
         <span class="precio">$3.000</span>
-        <button class="agregar-carrito" data-producto="galletas biscuit">agregar al carrito</button>
+        <button class="agregar-carrito" data-producto="galletas biscuit" data-precio="3.000" data-imagen="Imagenes/galletas biscuit.jpg">agregar al carrito</button>
       </div>
 
     <div class="producto">
@@ -77,7 +98,7 @@
       <h3>Pan quesillo</h3>
       <p>Pan suave y ligeramente dorado, relleno con quesillo (queso fresco suave o fundente).</p>
       <span class="precio">$5.000</span>
-      <button class="agregar-carrito" data-producto="Pan quesillo">agrefar al carrito</button>
+      <button class="agregar-carrito" data-producto="Pan quesillo" data-precio="5.000" data-imagen="Imagenes/Pan quesillo.jpg">agrefar al carrito</button>
     </div>
 
     <div class="producto">
@@ -85,15 +106,15 @@
         <h3>Galletas de grajea</h3>
         <p>Galletas dulces, crujientes y decoradas con grageas de colores (bolitas de azúcar), ideales para niños y celebraciones.</p>
         <span class="precio">$2.500</span>
-        <button class="agregar-carrito" data-producto="galletas de grajea">agregar al carrito</button>
+        <button class="agregar-carrito" data-producto="galletas de grajea" data-precio="2.500" data-imagen="Imagenes/galletas de grajea.jpg">agregar al carrito</button>
     </div>
 
     <div class="producto">
         <img src="Imagenes/torta de tres leches de cafe.jpg" alt="torta de tres leches de cafe">
         <h3>Torta de tres leches de cafe</h3>
         <p>Torta de tres leches infusionada con café, esponjosa, húmeda y con un sabor profundo y equilibrado que deleita el paladar.</p>
-        <span class="precio">$40.000 - 100.000</span>
-        <button class="agregar-carrito" data-producto="torta de tres leches de cafe">agregar al carrito</button>
+        <span class="precio">$100.000</span>
+        <button class="agregar-carrito" data-producto="torta de tres leches de cafe" data-precio="100.000" data-imagen="Imagenes/torta de tres leches de cafe.jpg">agregar al carrito</button>
     </div>
 
     <div class="producto">
@@ -101,23 +122,23 @@
       <h3>Pera</h3>
       <p>Pan suave y esponjoso con forma de pera, ligeramente dulce y con un toque de vainilla</p>
       <span class="precio">$3.500</span>
-      <button class="agregar-carrito" data-producto="peras">agregar al carrito</button>
+      <button class="agregar-carrito" data-producto="peras" data-precio="3.500" data-imagen="Imagenes/peras.jpg">agregar al carrito</button>
     </div>
 
     <div class="producto">
       <img src="Imagenes/torta-maracuya.jpg" alt="torta-maracuya">
       <h3>Torta de maracuya</h3>
       <p>Torta esponjosa y húmeda con el sabor exótico y refrescante del maracuyá, coronada con una suave crema de fruta y un toque cítrico irresistible.</p>
-      <span class="precio">$20.000 - 70.000</span>
-      <button class="agregar-carrito" data-producto="torta-maracuya">agregar al carrito</button>
+      <span class="precio">$70.000</span>
+      <button class="agregar-carrito" data-producto="torta-maracuya" data-precio="70.000" data-imagen="Imagenes/torta-maracuya.jpg">agregar al carrito</button>
     </div>
 
     <div class="producto">
       <img src="Imagenes/torta de tres leches de fresa.jpg" alt="torta de tres leches de fresa">
       <h3>Torta de tres leches de fresa</h3>
       <p>Torta de tres leches con sabor a fresa, suave, húmeda y coronada con crema y trozos de fruta fresca. Un postre clásico con un toque frutal irresistible.</p>
-      <span class="precio">$40.000 - 100.000</span>
-      <button class="agregar-carrito" data-producto="torta de tres leches de fresa">agregar al carrito</button>
+      <span class="precio">$100.000</span>
+      <button class="agregar-carrito" data-producto="torta de tres leches de fresa" data-precio="100.000" data-imagen="Imagenes/torta de tres leches de fresa.jpg">agregar al carrito</button>
     </div>
 
     <div class="producto">
@@ -125,25 +146,25 @@
       <h3>Pan relleno con dulce de leche</h3>
       <p>Pan suave y esponjoso, ligeramente dulce, relleno generosamente con dulce de leche cremoso y tradicional.</p>
       <span class="precio">$8.000</span>
-      <button class="agregar-carrito" data-producto="pan rellenocon dulce de leche">agregar al carrito</button>
+      <button class="agregar-carrito" data-producto="pan rellenocon dulce de leche" data-precio="8.000" data-imagen="Imagenes/pan relleno con dulce de leche.png">agregar al carrito</button>
     </div>
 
     <div class="producto">
       <img src="Imagenes/torta de tres leche chocolate.jpg" alt="torta de tres leches chocolate">
       <h3>Torta de tres leches de chocolate</h3>
       <p>Torta de tres leches con chocolate: húmeda, intensa y cremosa. Una versión irresistible del clásico, ideal para los amantes del cacao.</p>
-      <span class="precio">40.000 - 70.000</span>
-      <button class="agregar-carrito" data-producto="torta de tres leches chocolate">agregar al carrito</button>
+      <span class="precio">70.000</span>
+      <button class="agregar-carrito" data-producto="torta de tres leches chocolate" data-precio="70.000" data-imagen="Imagenes/torta de tres leche chocolate.jpg">agregar al carrito</button>
     </div>
 
     <div class="producto">
       <img src="Imagenes/torta de tres leches de mango.png" alt="torta de tres leches de mango">
       <h3>Torta de tres leches de mango</h3>
       <p>Torta de tres leches con mango: tropical, suave y refrescante. Un postre cremoso con el toque dulce y frutal del mango natural.</p>
-      <span class="precio">$40.000 - 100.000</span>
-      <button class="agregar-carrito" data-producto="torta de tres leches de mango">agregar al carrito</button>
+      <span class="precio">$100.000</span>
+      <button class="agregar-carrito" data-producto="torta de tres leches de mango" data-precio="100.000" data-imagen="Imagenes/torta de tres leches de mango.png">agregar al carrito</button>
     </div>
-  </section>
-<body>
+    </section>
+    <script src="main.js"></script>
 </body>
 </html>
